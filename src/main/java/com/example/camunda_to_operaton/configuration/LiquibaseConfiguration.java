@@ -11,13 +11,13 @@ import javax.sql.DataSource;
 @ConditionalOnProperty( value = "spring.liquibase.enabled", havingValue = "true")
 public class LiquibaseConfiguration {
 
-    private static final String CAMUNDA_CHANGELOG ="classpath:org/camunda/bpm/engine/db/liquibase/camunda-changelog.xml";
+    private static final String OPERATON_CHANGELOG ="classpath:org/operaton/bpm/engine/db/liquibase/operaton-changelog.xml";
 
     @Bean
     public SpringLiquibase liquibaseUpdateChangelog(DataSource dataSource) {
         SpringLiquibase liquibase = new SpringLiquibase();
         liquibase.setDataSource(dataSource);
-        liquibase.setChangeLog(CAMUNDA_CHANGELOG);
+        liquibase.setChangeLog(OPERATON_CHANGELOG);
 
         return liquibase;
     }
