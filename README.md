@@ -6,6 +6,9 @@ PoC for migrating from Camunda to Operaton with Liquibase
 
 - Java 17
 - Maven 3+
+- Docker/Podman
+
+NOTE: if you want you can use nix flake to replicate the required environment (just run `nix develop` to enter the shell)
 
 ## Migration test
 
