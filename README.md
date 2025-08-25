@@ -23,3 +23,5 @@ mvn spring-boot:run
 With this the DB should be created using liquibase migration scripts. 
 Now let's stop the application and switch to `operaton` branch that uses the Operaton dependencies. 
 Then run again the application and there should be the liquibase error due to migration being re-run.
+
+NOTE: if you try to run the `operaton` branch with an empty DB, the operaton server starts without any issue.
