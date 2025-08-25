@@ -1,0 +1,24 @@
+# Camunda to Operaton with liquibase
+
+PoC for migrating from Camunda to Operaton with Liquibase
+
+## Requirements
+
+- Java 17
+- Maven 3+
+
+## Migration test
+
+First use the `main` branch which uses Camunda dependencies. It requires first the postgres DB to be running.
+Use docker for this:
+```shell
+docker-compose -f local/docker-compose.yaml up
+```
+
+Then run the application:
+```shell
+mvn spring-boot:run
+```
+
+With this the DB should be created using liquibase migration scripts. 
+Now let's switch to `operaton` branch that uses the Operaton dependencies.
