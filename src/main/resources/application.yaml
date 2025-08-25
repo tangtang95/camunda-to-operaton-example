@@ -1,0 +1,23 @@
+spring:
+  application.name: camunda-to-operaton
+
+  liquibase:
+    enabled: true
+    user: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:postgres}
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/postgres}
+  datasource:
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:postgres}
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/postgres}
+
+camunda.bpm:
+  job-execution:
+    deployment-aware: true
+  history-level: FULL
+  authorization.enabled: true
+  default-serialization-format: application/json
+  filter.create: All Tasks
+  admin-user:
+    id: admin
+    password: admin
